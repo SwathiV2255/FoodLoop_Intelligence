@@ -1,0 +1,12 @@
+
+donor_id,food_name,category,quantity_kg,collection_deadline,handling_requirements,food_status
+1,Vegetable Rice,Cooked Food,20,2026-12-14 18:00,Keep refrigerated,Available
+2,Fresh Carrots,Vegetables,15,2026-12-14 16:00,Store in a cool place,Available
+3,Bread and Buns,Bakery Products,10,2026-12-14 12:00,Store in a dry place,Available
+4,Fresh Vegetable Curry,Cooked Food,25,2026-12-14 17:00,Keep refrigerated,Available
+5,Fresh Apples,Fruits,18,2026-12-14 15:00,Store in a cool place,Available
+6,Milk Packets,Dairy Products,12,2026-12-14 14:00,Maintain cold storage,Available
+7,Packaged Biscuits,Packaged Food,30,2026-12-15 12:00,Store in a dry place,Available
+8,Fresh Chapati,Cooked Food,15,2026-12-13 20:00,Keep covered and refrigerated,Available
+9,Fresh Bananas,Fruits,22,2026-12-14 13:00,Store in a cool place,Available
+10,Vegetable Salad,Vegetables,8,2026-12-13 19:00,Keep refrigerated,Available

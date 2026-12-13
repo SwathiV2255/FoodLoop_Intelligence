@@ -1,0 +1,12 @@
+
+recipient_name,recipient_type,required_category,capacity_kg,location,latitude,longitude,availability
+Helping Hands NGO,NGO,Vegetables,30,Ernakulam,9.9816,76.2999,Available
+Care Home,Old Age Home,Cooked Food,25,Kochi,9.9312,76.2673,Available
+Hope Shelter,Shelter,Bakery Products,15,Edappally,10.0261,76.3125,Available
+Bright Future,Orphanage,Fruits,20,Kakkanad,10.0159,76.3419,Available
+Community Kitchen,Community Kitchen,Cooked Food,50,Vyttila,9.9674,76.3188,Available
+Mercy Foundation,NGO,Vegetables,40,Aluva,10.1076,76.3516,Available
+Safe Haven,Shelter,Packaged Food,20,Fort Kochi,9.9650,76.2420,Available
+Little Stars,Orphanage,Dairy Products,15,Maradu,9.9310,76.3210,Available
+Good Life Centre,Old Age Home,Fruits,25,Thrippunithura,9.9495,76.3420,Available
+Hope Kitchen,Community Kitchen,Cooked Food,35,Kalamassery,10.0520,76.3180,Available

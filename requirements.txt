@@ -1,0 +1,12 @@
+
+pandas
+numpy
+streamlit
+plotly
+fastapi
+uvicorn
+geopandas
+folium
+streamlit-folium
+ortools
+scikit-learn
